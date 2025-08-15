@@ -1,0 +1,24 @@
+^Project Title
+-Study Planner
+
+^Overview / Description
+-An app that encourages study habits, reminds you on upcoming deadlines, and organizes your work.
+
+^Features
+-Notifies users when it's time to study 
+-Adds background noise (depends on the users liking)
+-To-do-lists
+-Reminds users if a deadline is almost due
+
+^How to Run / Requirements
+1. Install on any device (Andriod,IOS,Mac,Windows,Etc)
+2. Allow access to files/storage and location 
+3. Allow notification settings
+
+^Sample Interaction / Example Output
+-For example, the user is expected to make a to-do-list in which the system will remind the user to complete the list depending on the users preference (i.e. every hour, daily, etc.)
+
+^Contributors
+-Arcala, Audrey 
+-Abrea, Crisadelle 
+-Micairan, Alrin
