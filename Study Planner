@@ -16,7 +16,9 @@
 3. Allow notification settings
 
 ^Sample Interaction / Example Output
--For example, the user is expected to make a to-do-list in which the system will remind the user to complete the list depending on the users preference (i.e. every hour, daily, etc.)
+-Set a date, and time for a study session
+Date: August 21, 2025
+Time: 1-4 pm
 
 ^Contributors
 -Arcala, Audrey 
